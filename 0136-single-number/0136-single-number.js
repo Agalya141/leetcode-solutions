@@ -3,19 +3,9 @@
  * @return {number}
  */
 var singleNumber = function (nums) {
-    let count = {}
-    for (let i = 0; i < nums.length; i++){
-        if(count[nums[i]]){
-            count[nums[i]] += 1
-        }
-        else{
-            count[nums[i]] = 1
-        }
+    let result = 0
+    for (let i = 0; i < nums.length; i++) {
+        result = result ^ nums[i]
     }
-    for(let keys in count){
-        if(count[keys] === 1){
-            return Number(keys)
-        }
-    }
-
+    return result
 };
