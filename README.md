@@ -10,6 +10,7 @@
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/Agalya141/leetcode-solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0242-valid-anagram](https://github.com/Agalya141/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/Agalya141/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -24,6 +25,7 @@
 | [0169-majority-element](https://github.com/Agalya141/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/Agalya141/leetcode-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Agalya141/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/Agalya141/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +40,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Agalya141/leetcode-solutions/tree/main/0169-majority-element/) | Easy |
+| [0383-ransom-note](https://github.com/Agalya141/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
