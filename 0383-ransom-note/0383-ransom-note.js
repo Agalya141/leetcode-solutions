@@ -4,6 +4,9 @@
  * @return {boolean}
  */
 var canConstruct = function (ransomNote, magazine) {
+    if(ransomNote.length > magazine.length){
+        return false;
+    }
     let count = {};
     for (let i = 0; i < magazine.length; i++) {
         if (count[magazine[i]]) {
@@ -18,7 +21,7 @@ var canConstruct = function (ransomNote, magazine) {
             count[ransomNote[i]] -= 1
         }
         else {
-            return false
+            return false;
         }
     }
     return true
